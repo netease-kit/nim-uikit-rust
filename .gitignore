@@ -1,0 +1,21 @@
+/target/
+/nim-data/
+.DS_Store
+
+.runtime/
+
+# Local connection profiles, SDK state and private test results
+.env
+.env.*
+!.env.example
+login-profile.json
+preferences-*.json
+*.db
+*.db-*
+*.log
+*.pem
+*.p12
+*.key
+*.app/
+*.dmg
+/docs/rust-pc-uikit/
